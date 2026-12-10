@@ -1,4 +1,4 @@
-# resume optimizer
+# Resume Optimizer
 
 Resume-as-code.
 
